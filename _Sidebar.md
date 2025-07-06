@@ -1,1 +1,3 @@
 - [Getting Started](https://github.com/mysurvive/so-inspired/wiki/Getting-Started)
+- [Settings](https://github.com/mysurvive/so-inspired/wiki/Settings)
+  - [Color Picker](https://github.com/mysurvive/so-inspired/wiki/Color-Picker)
