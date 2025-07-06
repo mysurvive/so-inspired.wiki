@@ -12,7 +12,7 @@
   - No Inspiration Message: Sent when inspiration would be used, but the player has no more inspiration
 
 The two variables that are available at the time of this writing are:
- - $$NAME$$: translates to the name of the player that is meeting the criteria
- - $$INSPIRATION_NAME$$: translates to the setting for "Inspiration Name"
+ - `$$NAME$$`: translates to the name of the player that is meeting the criteria
+ - `$$INSPIRATION_NAME$$`: translates to the setting for "Inspiration Name"
 
 Any sentence is allowed, as long as the two reserved variables are used as intended.
