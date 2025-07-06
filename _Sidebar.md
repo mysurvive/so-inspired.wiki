@@ -4,3 +4,4 @@
   - [Maximum Inspiration](https://github.com/mysurvive/so-inspired/wiki/Maximum-Inspiration)
   - [Show Inspiration on Player List](https://github.com/mysurvive/so-inspired/wiki/Show-Inspiration-on-Player-List)
   - [Use Shared Inspiration](https://github.com/mysurvive/so-inspired/wiki/Use-Shared-Inspiration)
+  - [Only One Reroll](https://github.com/mysurvive/so-inspired/wiki/Only-One-Reroll)
