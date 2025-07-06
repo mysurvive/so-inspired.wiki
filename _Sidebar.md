@@ -7,3 +7,4 @@
   - [Only One Reroll](https://github.com/mysurvive/so-inspired/wiki/Only-One-Reroll)
   - [Inspiration Messages](https://github.com/mysurvive/so-inspired/wiki/Inspiration-Messages)
   - [Inspiration Name](https://github.com/mysurvive/so-inspired/wiki/Inspiration-Name)
+  - [Hotkey: Inspiration Handler](https://github.com/mysurvive/so-inspired/wiki/Hotkey:-Inspiration-Handler)
