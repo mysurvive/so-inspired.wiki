@@ -1,5 +1,3 @@
-So Inspired is a module that grants players playing Dungeons and Dragons 5th Edition an additional "pool" of inspiration, similar to Hero Points in Pathfinder 2e or bennies in SWADE.
-
 To get started, you must meet the following requirements:
 
 - Foundry VTT Version: 13
