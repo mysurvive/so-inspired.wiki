@@ -1,0 +1,4 @@
+- Description: Changes the default usage of inspiration from being a per-user resource to a group shared resource.
+- Type: Global
+- Default: False
+- Explanation: When true, players gain and use inspiration into a singular pool. Player A may gain inspiration, but each player in the group may thereafter use it.
