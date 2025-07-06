@@ -1,0 +1,4 @@
+- Description: Maximum Inspiration changes the maximum number of inspiration points that a user or group can hold.
+- Type: Global
+- Default: 1
+- Explanation: Change the value to a positive integer to allow players to bank more inspiration.
