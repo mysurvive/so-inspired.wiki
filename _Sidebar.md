@@ -2,3 +2,4 @@
 - [Settings](https://github.com/mysurvive/so-inspired/wiki/Settings)
   - [Color Picker](https://github.com/mysurvive/so-inspired/wiki/Color-Picker)
   - [Maximum Inspiration](https://github.com/mysurvive/so-inspired/wiki/Maximum-Inspiration)
+  - [Show Inspiration on Player List](https://github.com/mysurvive/so-inspired/wiki/Show-Inspiration-on-Player-List)
