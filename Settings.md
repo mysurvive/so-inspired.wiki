@@ -11,3 +11,5 @@ So Inspired! has a number of settings that allow customization of how inspiratio
   - Remove Inspiration Message
   - No Inspiration Message
 - Inspiration Name: Changes what Inspiration is called in your game.
+
+When reading the pages above, a Setting Type of "Client" means that this can be changed per-user and only affects the single user. "Global" settings can only be changed by the GM and affects all players.
