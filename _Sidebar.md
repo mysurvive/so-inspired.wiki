@@ -1,1 +1,1 @@
-- Getting Started
+- [Getting Started](https://github.com/mysurvive/so-inspired/wiki/Getting-Started)
