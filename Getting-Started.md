@@ -2,9 +2,9 @@ So Inspired is a module that grants players playing Dungeons and Dragons 5th Edi
 
 To get started, you must meet the following requirements:
 
-Foundry VTT Version: 13
-DnD5e Version: 5.0.3+
-SocketLib Version: 1.1.0+ (https://foundryvtt.com/packages/socketlib)
+- Foundry VTT Version: 13
+- DnD5e Version: 5.0.3+
+- SocketLib Version: 1.1.0+ (https://foundryvtt.com/packages/socketlib)
 
 Once the above are installed, each player must claim their character. A player must have Owner permissions granted by the GM in order to claim a character. Once they have owner permissions, they can claim their character by opening the player menu, right clicking their username, and clicking User Configuration
 
