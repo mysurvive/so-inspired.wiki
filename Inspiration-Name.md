@@ -1,0 +1,4 @@
+- Description: Changes the name of "Inspiration"
+- Type: Global
+- Default: "Inspiration"
+- Explanation: Changes the name of the inspiration resource. For example, if you wanted your inspiration to be called "Hero Points," you would enter that here. All references to Inspiration will thereafter be called "Hero Points."
