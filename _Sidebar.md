@@ -6,3 +6,4 @@
   - [Use Shared Inspiration](https://github.com/mysurvive/so-inspired/wiki/Use-Shared-Inspiration)
   - [Only One Reroll](https://github.com/mysurvive/so-inspired/wiki/Only-One-Reroll)
   - [Inspiration Messages](https://github.com/mysurvive/so-inspired/wiki/Inspiration-Messages)
+  - [Inspiration Name](https://github.com/mysurvive/so-inspired/wiki/Inspiration-Name)
